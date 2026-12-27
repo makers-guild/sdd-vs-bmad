@@ -46,7 +46,7 @@ Teams adopting AI for development hear two sets of advice. One says to write the
 
 ### Where the idea came from
 
-The SpecPilot article [SDD vs BMAD](https://specpilot.dev/blog/sdd-vs-bmad-methodology-comparison/) lays out the contrast well in words and a table. This project turns it into something you can step through. It also builds on our own [spec-driven development guide](completed/04-spec-driven-development-guide.md) and on [How an Agent Thinks](03-how-an-agent-thinks.md), which uses the same step-through pattern.
+The SpecPilot article [SDD vs BMAD](https://specpilot.dev/blog/sdd-vs-bmad-methodology-comparison/) lays out the contrast well in words and a table. This project turns it into something you can step through. It also builds on our own spec-driven development guide and on [How an Agent Thinks](https://github.com/makers-guild/how-an-agent-thinks), which uses the same step-through pattern.
 
 > **Source caveat:** the article is written by a vendor of spec-driven tooling, so its description of BMAD is an interpretation. BMAD details in it were checked against version 7.2.1. The page must say so, and the research step must check BMAD's own documentation.
 
